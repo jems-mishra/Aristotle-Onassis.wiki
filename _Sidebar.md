@@ -1,5 +1,2 @@
 Aristotle Onassis
 
-Paragraph
-
-Events
