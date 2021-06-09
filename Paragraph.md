@@ -1,0 +1,1 @@
+A vivid description about him in an effective way.
